@@ -1,1 +1,1 @@
-<img width="1024" height="1024" alt="Vixen" src="https://github.com/user-attachments/assets/3fb4466b-5dc9-494c-82ca-15abc5f45227" />
+<img width="963" height="438" alt="image" src="https://github.com/user-attachments/assets/d655cfdd-ba19-43f7-933e-664f186fb45a" />
